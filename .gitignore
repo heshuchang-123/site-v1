@@ -1,0 +1,6 @@
+.DS_Store
+._*
+.vscode/
+/assets/docs/*
+!/assets/docs/何书畅-个人简历.pdf
+!/assets/docs/社区慢性病管理调研报告.pdf
